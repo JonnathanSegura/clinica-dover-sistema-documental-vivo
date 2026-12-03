@@ -9,7 +9,7 @@
 | 5 | No priorizar Nakura frente a CRM y captación | Mismo criterio de impacto/esfuerzo | Nakura queda en nivel medio de prioridad | Vigente |
 | 6 | Construir el Sistema Documental Vivo | Evitar pérdida de información dispersa entre chats, documentos y plataformas | Origen de este repositorio y del histórico maestro | Vigente / en evolución continua |
 | 7 | No conectar HUBU a la línea institucional de WhatsApp hasta validación técnica formal | Riesgo de conflicto de arquitectura API con QVET sobre la misma línea | QVET y HUBU operan con funciones separadas mientras se define arquitectura | Vigente desde 13/08/2026 |
-| 8 | Cambio de línea comercial: urgencias de Google Ads pasa a Comercial 1; Comercial 3 queda orientado a Pet Center | Reorganización de responsabilidades comerciales por canal | Redistribución de cargas de seguimiento | Aplicada (finales de mayo 2026) |
+| 8 | Cambio de línea comercial: urgencias de Google Ads pasa a Comercial 1; Comercial 3 queda orientado a la Tienda de Mascotas | Reorganización de responsabilidades comerciales por canal | Redistribución de cargas de seguimiento | Aplicada (finales de mayo 2026) |
 | 9 | Retomar Kommo como sistema de medición: un embudo nuevo de 5 etapas ("Dover - Atención"), WhatsApp del call center en modo coexistencia y, al inicio, sin bots ni mensajes automáticos sobre ese número | La plataforma sí funciona; faltaba proceso y trazabilidad de origen | Kommo pasa de dataset a sistema de medición; etiquetas únicas por origen (Google por campaña, Meta por red, TikTok, directo) | Aplicada 16–23/10/2026 |
 | 10 | Medir ventas cruzando la tabla del call center con Kommo desde marketing, sin modificar la tabla ni duplicar trabajo | No entorpecer al call center; necesidad de costo por paciente | Cruce nocturno por teléfono (ver `scripts/`) | Aplicada 26/10/2026 |
 | 11 | Unificar el embudo viejo y "Dover - Atención" en un solo embudo principal | Doble gestión y mensajes en dos lugares | "Dover - Atención" principal; el viejo queda como archivo histórico | Aplicada 29/10/2026 (en observación 7 días) |
@@ -46,8 +46,8 @@
 
 ## Nota sobre nombres
 
-Los nombres del equipo comercial se anonimizan en este repositorio público (ver `docs/10-procedimientos/seguridad-documental.md`).
+Los nombres del equipo comercial se anonimizan en este repositorio público (ver `01-contexto-y-reglas.md`, sección 5).
 
 ## Fuente
 
-`docs/historico/Clinica_Dover_Sistema_Documental_Vivo_Historico_2026.md`, sección 27 (decisiones 1–8) y registros de ejecución de octubre–noviembre de 2026 (decisiones 9–41).
+Histórico maestro (`../archivo/historico-maestro-2026.md`, sección 27 para las decisiones 1–8) y registros de ejecución de octubre–diciembre de 2026 (decisiones 9–41).

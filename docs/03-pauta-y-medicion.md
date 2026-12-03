@@ -14,7 +14,7 @@
 
 | Periodo | Qué pasó | Aprendizaje |
 |---|---|---|
-| Jun–jul | Search "Urgencias 24/7" (lanzada el 9/6): CTR ≈ 12 %, conversión ≈ 42 %, costo por conversión ≈ COP 1.500; hasta ≈ 83 % de impresiones perdidas por presupuesto. Dirección aprobó subir el presupuesto (+67 %) | El límite era el presupuesto frente a la demanda, no el rendimiento; las "conversiones" eran acciones de bajo costo, no pacientes |
+| Jun–jul | Search "Urgencias 24/7" (lanzada el 9/6): alto porcentaje de impresiones perdidas por presupuesto. Dirección aprobó subir el presupuesto (+67 %) | El límite era el presupuesto frente a la demanda, no el rendimiento; las "conversiones" eran acciones de bajo costo, no pacientes |
 | Sep–oct | Se eliminan reglas automáticas de presupuesto; Customer Match con base propia y Política de Datos v2; Demand Gen "Laboratorio" (13/10); todo mensaje aterriza en el WhatsApp del call center (22/10) | Un solo canal medible; sin formularios que nadie devuelve |
 | 3/11 | Se pausa Urgencias v1 y se publica **v2** (llamadas y WhatsApp, radio 12 km, sin landing nueva) | La v1 acumulaba gasto sin retorno; la v2 entrega estable y barata |
 | 5–17/11 | Demand Gen "Reconocimiento" con el bono (vence 27/11) → pausada el 17/11 | El 98 % de impresiones fue a un video que decía "70 años"; las "conversiones" eran suscripciones a YouTube |
@@ -28,7 +28,7 @@
 
 ## 3. Meta Ads
 
-- **Jun–jul (Tienda de Mascotas, Rappi, Semana del Perro):** costo por conversación ≈ COP 2.000–3.400; solo ≈ 27 % de las conversaciones llegaban a registrarse como lead. *El cuello de botella era la fuga entre conversación y seguimiento, no la demanda.*
+- **Jun–jul (Tienda de Mascotas, Rappi, Semana del Perro):** solo ≈ 27 % de las conversaciones llegaban a registrarse como lead. *El cuello de botella era la fuga entre conversación y seguimiento, no la demanda.*
 - **Reconocimiento (28/10):** alcance muy superior al planeado, pero >90 % del gasto fue a Facebook (la red más pequeña) y casi no movió seguidores. Se corrigió con ubicaciones manuales y fecha de fin. *Declarar el éxito de antemano.*
 - **Noviembre:** "Valoración" (leads, 17–20/11) → 37 clics, 2 conversaciones, 0 citas → pausada. "Seguidores" (desde 20/11) → pausada el 26/11 para liberar presupuesto. **"Gabrica 15 %"** (Tiendas de Mascotas, 27–28/11, dos conjuntos con destino al WhatsApp de cada tienda y texto precargado por tienda): 3 conversaciones, sin ventas confirmadas.
 - **Estado 1/12:** ninguna campaña entrega. La cuenta publicitaria quedó **inhabilitada por un pago pendiente** (sin método de pago registrado); pagar requiere gerencia. Hay campañas antiguas con el interruptor encendido que podrían reactivarse al arreglar el pago: apagarlas antes.

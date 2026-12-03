@@ -28,7 +28,7 @@
 
 ## 3. Meta Ads
 
-- **Jun–jul (Pet Center, Rappi, Semana del Perro):** costo por conversación ≈ COP 2.000–3.400; solo ≈ 27 % de las conversaciones llegaban a registrarse como lead. *El cuello de botella era la fuga entre conversación y seguimiento, no la demanda.*
+- **Jun–jul (Tienda de Mascotas, Rappi, Semana del Perro):** costo por conversación ≈ COP 2.000–3.400; solo ≈ 27 % de las conversaciones llegaban a registrarse como lead. *El cuello de botella era la fuga entre conversación y seguimiento, no la demanda.*
 - **Reconocimiento (28/10):** alcance muy superior al planeado, pero >90 % del gasto fue a Facebook (la red más pequeña) y casi no movió seguidores. Se corrigió con ubicaciones manuales y fecha de fin. *Declarar el éxito de antemano.*
 - **Noviembre:** "Valoración" (leads, 17–20/11) → 37 clics, 2 conversaciones, 0 citas → pausada. "Seguidores" (desde 20/11) → pausada el 26/11 para liberar presupuesto. **"Gabrica 15 %"** (Tiendas de Mascotas, 27–28/11, dos conjuntos con destino al WhatsApp de cada tienda y texto precargado por tienda): 3 conversaciones, sin ventas confirmadas.
 - **Estado 1/12:** ninguna campaña entrega. La cuenta publicitaria quedó **inhabilitada por un pago pendiente** (sin método de pago registrado); pagar requiere gerencia. Hay campañas antiguas con el interruptor encendido que podrían reactivarse al arreglar el pago: apagarlas antes.

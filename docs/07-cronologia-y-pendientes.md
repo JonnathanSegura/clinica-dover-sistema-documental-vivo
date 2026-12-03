@@ -8,7 +8,7 @@
 |---|---|---|
 | May 2026 | Gobierno | Kickoff (8–15/5): rol de Marketing Digital y Growth, plan 30-60-90, RACI, HubSpot como CRM *planeado* (ver `archivo/`) |
 | May | CRM | Auditoría de Kommo: baja adopción → se pausa y se prioriza pauta medible |
-| Jun | Pauta | Google Ads Urgencias 24/7 (9/6) y Meta Pet Center/Rappi; dirección aprueba subir presupuestos |
+| Jun | Pauta | Google Ads Urgencias 24/7 (9/6) y Meta (Tienda de Mascotas y Rappi); dirección aprueba subir presupuestos |
 | Jul | IA / SEO | Primer dataset (100 conversaciones en 25 categorías); auditoría SEO de Urgencias (22/7) y publicación (29/7) |
 | Ago | Gobierno | Directiva de sede única (3/8, luego reemplazada); riesgo QVET–HUBU (13/8); Fase 0 técnica (14/8); histórico maestro y reorganización del repo (15/8) |
 | Sep | Web / Medición | Limpieza de plugins (≈ 30 % más rápido); GA4 revela 0 conversiones (21/9); Customer Match y Política de Datos v2 (30/9) |

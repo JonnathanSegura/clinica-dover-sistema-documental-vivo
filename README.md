@@ -1,49 +1,45 @@
 # Clínica Dover — Sistema Documental Vivo
 
-Sistema documental vivo del proyecto profesional **Clínica Dover**, bajo el rol de Marketing Digital, Growth, CRM, Automatización con IA y Transformación Digital.
+Memoria institucional y fuente de verdad del ecosistema digital de **Clínica Dover** (clínica veterinaria premium de Bogotá): marketing digital, pauta, CRM, agentes de IA, web, reputación y medición.
 
-Este repositorio funciona como la **fuente documental versionada** de captación, conversión, trazabilidad comercial, CRM, IA aplicada y transformación digital de la clínica — no como un depósito de archivos.
+**Objetivo del proyecto:** captar más pacientes con **trazabilidad de punta a punta** (anuncio → conversación → cita → factura), convertir mejor y operar un ecosistema digital medible, documentado y cada vez más automatizado.
 
-**Última actualización:** 26 de noviembre de 2026 (reorganización previa: 15 de agosto de 2026).
-**Periodo documentado:** desde mayo de 2026 (kickoff del proyecto). El histórico maestro llega hasta el 26 de noviembre (secciones 1–29 con corte al 15 de agosto y secciones 30, 31 y 32 de actualización).
+**Última actualización:** 3 de diciembre de 2026 · **Periodo documentado:** mayo–diciembre de 2026.
 
-## Cómo navegar este repositorio
+> *Marketing genera oportunidades, comercial convierte, operación retiene.*
 
-| Quiero encontrar... | Dónde está |
+## Dónde está cada cosa
+
+| Si quieres saber… | Lee |
 |---|---|
-| Memoria histórica completa del proyecto | `docs/historico/Clinica_Dover_Sistema_Documental_Vivo_Historico_2026.md` |
-| Gobierno del proyecto, rol, directiva de sedes vigente | `docs/00-gobierno/` |
-| Marketing digital, Meta Ads, Google Ads | `docs/02-marketing-digital/` |
-| WordPress, sitio web, SEO | `docs/03-web-seo/` |
-| CRM (Kommo) y gestión de leads | `docs/04-crm-leads/` |
-| Agentes de IA (HUBU en la Tienda de Mascotas; Kommo en redes) | `docs/05-ia-automatizacion/` |
-| QVET (firma digital + WhatsApp API) | `docs/06-qvet/` |
-| Contenido, redes sociales, identidad | `docs/07-contenido-redes/` |
-| KPIs y reportes | `docs/09-kpis-reportes/` |
-| Procedimientos, seguridad documental y reglas de textos al cliente | `docs/10-procedimientos/` |
-| Bitácora, pendientes, cronología, decisiones estratégicas | `docs/11-bitacora/` (decisiones en `docs/00-gobierno/decisiones-estrategicas.md`) |
-| Portafolio profesional | `docs/12-portafolio/` |
-| Código de automatización (cruce Call center ↔ Kommo) | `scripts/` |
-| Documentos base editables (PDF/DOCX) | `DOCUMENTOS_BASE/` |
-| Plantillas reutilizables | `PLANTILLAS/` |
-| Contenido original del arranque del proyecto (mayo 2026) | `docs/historico/2026-05-kickoff/` |
+| Qué es Dover hoy: sedes, canales, equipo, reglas de marca y seguridad | [`docs/01-contexto-y-reglas.md`](docs/01-contexto-y-reglas.md) |
+| Qué se decidió y por qué (41 decisiones) | [`docs/02-decisiones.md`](docs/02-decisiones.md) |
+| Google Ads, Meta, canal DiDi, GA4, UTM y KPIs | [`docs/03-pauta-y-medicion.md`](docs/03-pauta-y-medicion.md) |
+| Kommo, bot, agentes de IA (redes y Tienda de Mascotas), QVET | [`docs/04-crm-y-agentes-ia.md`](docs/04-crm-y-agentes-ia.md) |
+| Sitio web, rendimiento y SEO | [`docs/05-web-y-seo.md`](docs/05-web-y-seo.md) |
+| Contenido, redes y reputación de reseñas | [`docs/06-contenido-y-reputacion.md`](docs/06-contenido-y-reputacion.md) |
+| Hitos y pendientes por prioridad | [`docs/07-cronologia-y-pendientes.md`](docs/07-cronologia-y-pendientes.md) |
+| Caso de estudio profesional | [`docs/08-portafolio.md`](docs/08-portafolio.md) |
+| Código del cruce nocturno call center ↔ Kommo | [`scripts/`](scripts/) |
+| Formatos reutilizables | [`PLANTILLAS/`](PLANTILLAS/) |
+| Material histórico (memoria maestra, kickoff de mayo, planes base) | [`archivo/`](archivo/) |
 
-## Estado general del proyecto
+**Si llegas por primera vez:** lee `01` (10 minutos), luego `07` para el estado actual y los pendientes.
 
-A noviembre de 2026 el proyecto pasó de diagnosticar a operar: Kommo reactivado como sistema de medición, cruce nocturno con el call center, tres sedes con enfoque propio, un agente de IA en producción en la Tienda de Mascotas, un segundo agente en piloto en Instagram y Facebook, una cadena de medición (GA4, etiquetas, UTM) en construcción y reglas de corte para la pauta.
+## Estado en una mirada (3/12/2026)
 
-Ver `docs/11-bitacora/pendientes-actuales.md` para pendientes vigentes por prioridad, y `docs/11-bitacora/cronologia-maestra.md` para la evolución completa desde mayo de 2026.
+- **Medición:** Kommo funciona como sistema de medición con embudo único, etiquetas de origen y cruce nocturno con el call center. Falta el eslabón final: citas por campaña, que depende de que el call center marque etapas.
+- **Pauta:** una sola campaña activa (Google Search Urgencias) con revisión el 15/12; Meta sin entrega por un pago pendiente de la cuenta.
+- **IA:** agente en producción en la Tienda de Mascotas; en redes responde el bot v3 mientras gerencia decide entre créditos, un asistente propio con la API de Claude o un cambio de CRM.
+- **Reputación:** la herramienta de reseñas termina a fin de diciembre; plan de salida en curso.
 
-## Principio del sistema
+## Cómo se mantiene
 
-> Marketing genera y organiza oportunidades; el equipo comercial cierra; la operación clínica retiene.
+- **Una información → un documento principal.** No se duplican contenidos entre archivos; se enlaza.
+- Las cifras llevan su fecha de corte; el detalle de gasto por campaña vive en los informes internos del proyecto, no aquí.
+- Cuando algo se completa, sale de los pendientes y, si aporta valor, queda en la cronología.
+- Cada registro importante explica: qué se hizo, por qué, qué se decidió, qué evidencia hay, qué impacto tiene y qué sigue.
 
-Cada avance importante debe registrar: fecha, contexto, decisión tomada, acción realizada, evidencia disponible, impacto esperado y próximo paso.
+## Seguridad — repositorio público
 
-## Seguridad documental — repositorio público
-
-Este repositorio es **público** desde el 15/08/2026. Nunca debe contener contraseñas, tokens, API keys, credenciales, datos médicos de pacientes, ni datos personales identificables de clientes, proveedores o colaboradores. Ver `docs/10-procedimientos/seguridad-documental.md`.
-
-## Metodología de trabajo
-
-Fuente principal: el histórico maestro consolidado. Fuentes especializadas: documentos por tema cuando aportan más profundidad que el histórico. Regla: una información → una fuente principal → referencias desde otros documentos (se evita duplicar contenido completo entre archivos).
+Nunca debe contener contraseñas, tokens, claves de API, datos de pacientes ni datos personales de clientes, proveedores o colaboradores. Ver [`docs/01-contexto-y-reglas.md`](docs/01-contexto-y-reglas.md#5-seguridad-documental-este-repo-es-público).

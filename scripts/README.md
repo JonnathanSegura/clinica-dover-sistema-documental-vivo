@@ -1,6 +1,6 @@
 # Scripts — automatización del cruce Call center ↔ Kommo
 
-Código real usado en el proyecto, **sin credenciales ni identificadores de la cuenta** (se leen de variables de entorno o de propiedades del script; ver `docs/10-procedimientos/seguridad-documental.md`).
+Código real usado en el proyecto, **sin credenciales ni identificadores de la cuenta** (se leen de variables de entorno o de propiedades del script; ver `docs/01-contexto-y-reglas.md` (sección 5)).
 
 | Archivo | Qué hace | Dónde corre |
 |---|---|---|

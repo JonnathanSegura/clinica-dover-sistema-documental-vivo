@@ -1,6 +1,6 @@
 # 06 · Contenido, redes y reputación
 
-*Corte: 3 de diciembre de 2026.*
+*Corte: 23 de diciembre de 2026.*
 
 ## 1. Contenido y redes
 
@@ -9,19 +9,21 @@
 - **Comentarios:** responder solo lo sin responder y reciente (hasta 3 meses); quejas, reclamos y agresiones quedan para revisión; casos de gerencia no se tocan; un corazón no cuenta como respuesta (salvo mensajes de solo emojis). En Instagram se verifica con recarga que la respuesta quedó anidada. Facebook se responde a mano. Los comentarios son manuales: el bot y el agente solo atienden mensajes privados.
 - **Sello de trayectoria: 71 años.** Un video de marca decía "70 años" y recibió casi todas las impresiones de una campaña; reexportar antes de reutilizarlo.
 - **Propuesta en ideación (23/11):** publicación estilo revista "Casa Segura" sobre cinco peligros de intoxicación en casa, con referencia de estilo de un catálogo editorial. Piezas públicas de urgencias publican ambos canales de atención (ver `01`).
+- **Gestión del 18/12:** nueve respuestas publicadas entre Instagram, Facebook, TikTok y LinkedIn; sin pendientes recientes, salvo los casos en revisión. *Lección:* TikTok tarda en mostrar la respuesta; esperar y recargar dos veces antes de reintentar, para no duplicar.
 - Diciembre: contenido de ubicación de la sede de Santa Bárbara (video con copys para Instagram, TikTok y LinkedIn) y cortinilla navideña.
 
 ## 2. Reputación de reseñas de Google
 
-**Contexto:** la gestión se apoya en una herramienta de IA de terceros (dflow, US$39/mes) que **termina a fin de diciembre de 2026**. Objetivo: exportar los datos y replicar lo valioso con herramientas propias.
+**Contexto:** desde el **18/12** las reseñas se gestionan directo en el Administrador de Perfiles de Empresa de Google, en las tres fichas (Santa Bárbara, Tienda de Mascotas Santa Bárbara y Chicó). La herramienta de terceros (dflow) se dejó de usar; la idea es construir más adelante una aplicación propia con lo que valía la pena.
 
-**Qué vale la pena replicar:** bandeja única con "necesita respuesta"; **reglas por estrellas con aprobación** (4–5★ responde sola tras una espera; 1–3★ solo genera borrador que aprueba una persona); respuestas con tono de marca; panel con metas; análisis de IA por categorías; métricas del Perfil de Empresa; reporte semanal; calendario de publicaciones con aprobación; widget y QR.
-**Limitaciones:** no publica en Facebook; estados a veces inconsistentes con Google (verificar siempre en Google Business Profile); la ficha de la Tienda de Mascotas no está conectada.
+**Qué vale la pena replicar:** bandeja única con "necesita respuesta"; borradores con tono de marca y aprobación humana para 1 a 3 estrellas; panel con metas; análisis por categorías; reporte semanal; calendario de publicaciones; widget y QR.
 
 **Regla innegociable:** **prohibido filtrar o enrutar por calificación** (*review gating*; Google lo prohíbe). No se replican el formulario "detener comentario negativo" ni el enrutamiento por estrellas; revisar con jurídico.
 
-**Plan de réplica sin la herramienta:** hoja "Registro de reseñas" con revisión semanal fija · banco de respuestas por estrellas y tema (4–5★ directo; 1–3★ y casos delicados —muerte de mascota, acusaciones, temas legales— con borrador y aprobación) · alertas de Google Business Profile al correo del área · análisis trimestral con Claude sobre la exportación · solicitudes de reseña por QR/WhatsApp tras la cita **sin filtrar por calificación y con consentimiento** · plugin de reseñas en el sitio · publicaciones semanales por sede · reporte semanal generado desde la hoja.
+**Cómo se trabaja ahora:** revisión semanal fija (lunes) · 4 y 5 estrellas se responden con el estilo aprobado · 1 a 3 estrellas y casos delicados llevan borrador y aprobación previa · solo reseñas de menos de un mes; las negativas antiguas **no se reviven**.
 
-**Plan de salida (antes de fin de diciembre):** exportar reseñas de ambas sedes (hecho el 20/11), guardar reglas/tonos/respuestas tipo, exportar los Insights de IA, probar el conector MCP, pedir la exportación completa y confirmar qué pasa con los datos, implementar la hoja y el flujo en paralelo, y decidir con gerencia renovar o cambiar.
+**Estado (auditoría 21/12):** calificación 4,3 (Santa Bárbara), 4,2 (Tienda de Mascotas Santa Bárbara) y 4,5 (Chicó). En las 50 reseñas más recientes, 82 % tiene respuesta (meta 90 %); todas las de 4 y 5 estrellas recientes están respondidas. Chicó recibe cerca de una reseña al mes (meta: 4).
 
-**Estado (auditoría 25/11):** calificación 4,3 (Santa Bárbara) y 4,5 (Chicó); tasa de respuesta 96,8 % y 99,1 % (meta 90 %); **ritmo de reseñas nuevas muy por debajo de la meta** (4 y 1 en 30 días); publicaciones de Google detenidas desde el 29/10 (4+ semanas). Backlog de 51 sin responder, casi todo 2018–2023: las 5★ antiguas de Facebook se responden a mano; las negativas antiguas **no se reviven**. Dos borradores esperan aprobación (verificar en Google antes de aprobar para no duplicar) y un caso sigue en gerencia y jurídico. Revisión semanal programada (lunes, solo lectura).
+**Fichas de Google (21/12):** horario real de la Tienda de Mascotas (figuraba 24 horas), Chicó sin la categoría de urgencias, Santa Bárbara sin "se necesita cita" y chat de WhatsApp en las tres. Algunos cambios quedaron en revisión de Google: confirmar que se publicaron.
+
+**Pendiente:** solicitud de reseñas por QR o WhatsApp tras la cita, **sin filtrar por calificación y con consentimiento** · reactivar las publicaciones de Google (la última es del 29/10) · horario especial de fin de año.

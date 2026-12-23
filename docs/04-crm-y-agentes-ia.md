@@ -1,6 +1,6 @@
 # 04 · CRM (Kommo), bot, agentes de IA y QVET
 
-*Corte: 3 de diciembre de 2026.*
+*Corte: 23 de diciembre de 2026.*
 
 ## 1. Kommo: de CRM pausado a sistema de medición
 
@@ -12,29 +12,36 @@
 | 9/11 | El call center diligencia **directo en Kommo** (un lead por cita) |
 | 24/11 | Cruce automático call center → Kommo funcionando (ver §2) |
 
-**Diseño vigente:** etapas = avance del proceso; servicio, sede y canal = campos/etiquetas. Etiquetas únicas y autoexplicativas (Google por campaña, Meta por red, TikTok, directo). Un solo administrador de configuración. Una licencia Pro; los créditos de IA se reinician cada mes y no se acumulan. **HubSpot:** nunca se implementó (fue el plan de mayo); demo de evaluación con el proveedor el 3/12; Kommo está pagado por un año.
+**Diseño vigente:** etapas = avance del proceso; servicio, sede y canal = campos/etiquetas. Etiquetas únicas y autoexplicativas (Google por campaña, Meta por red, TikTok, directo). Un solo administrador de configuración. Una licencia Pro; los créditos de IA se reinician cada mes y no se acumulan. **HubSpot:** nunca se implementó (fue el plan de mayo); la demo con el proveedor fue el 3/12 y no hay decisión de cambio; Kommo está pagado por un año.
 
 ## 2. Cruce nocturno call center → Kommo (`scripts/`)
 
 El call center registra resultados en una hoja; Kommo no los veía. El script cruza por **teléfono de 10 dígitos** y mueve etapas/carga precios, todo registrado en `Log_Cruce`. Reglas: simulación primero; solo avanza (un ganado nunca retrocede a perdido); no pisa precios existentes; regla de fecha para no atribuir ventas antiguas a leads nuevos; corre a las 22:00.
 - **24/11:** la hoja leía la pestaña de octubre; ahora elige sola la del mes (requisito: pestañas con formato "MES AÑO"). Aplicó cambios de noviembre y una muestra de 11 leads coincidió con la hoja.
 - **2/12:** corregida la falla conocida: ahora valida el canal de la fila antes de cargar una venta a un lead con origen Google.
-- *Riesgos:* teléfonos mal digitados; la carga grande de ganados altera la medición por origen de noviembre; ≈ 130 ventas de la hoja sin lead en Kommo (no atribuibles a marketing).
+- **21/12:** la auditoría encontró el cruce en "sin cambios" desde el 1/12. Causas: la hoja entregaba las fechas como número de serie y la regla de canal del 2/12 bloqueaba las filas de WhatsApp, que son casi todas. Se corrigieron ambas, se simuló primero y esa noche aplicó 266 cambios; el 22/12 aplicó 15 más, sin errores. *Lección: un proceso automático que no reporta cambios durante días es una alerta, no una buena noticia.*
+- *Riesgos:* teléfonos mal digitados o no visibles (hay clientes de WhatsApp con nombre de usuario, que llegan sin número); la carga grande de ganados altera la medición por origen de noviembre; ≈ 130 ventas de la hoja sin lead en Kommo (no atribuibles a marketing).
 
-## 3. Atención por Instagram y Facebook: agente de IA y bot v3
+## 3. Atención por Instagram y Facebook: agente de IA
 
-**Cronología:** 13/11 piloto de bot + agente → 18–20/11 solo el agente (bot v2 apagado, comentarios manuales) → 23/11 primera revisión semanal (funciona en lo básico; fallas de repetición, cierre de cita y transferencia silenciosa; corregido en la "carga 11": aviso al transferir, respuestas cortas, canal de Recursos Humanos, cierre de cita con enlace precargado) → **25/11 el agente se desactiva** por el congelamiento del pago de créditos y responde el **bot v3 (copia corregida del v2)**.
+**Cronología:** 13/11 piloto de bot y agente → 20/11 solo el agente → 25/11 agente apagado por créditos y bot v3 en su lugar → **21/12 el agente vuelve como piloto** en los mensajes privados de Instagram y Facebook, con autorización de gerencia. El bot v3 queda sin disparador, como reversa. Los comentarios se siguen atendiendo a mano. El paso siguiente es el WhatsApp del call center, donde está casi todo el volumen.
 
-**Bot v3 (vigente, 2/12):**
-- Dispara con mensajes privados de Instagram y Facebook Messenger (no WhatsApp; los comentarios quedan fuera y se atienden a mano). Pausa de un día.
-- Un **enrutador de palabras clave** interpreta texto libre aun con un menú abierto. Sin coincidencia → etiqueta `sin-entender` + saludo con menú. "Hola/gracias" van al saludo; los emojis solos se ignoran. Revisión semanal de `sin-entender` para ampliar palabras clave.
-- Menús con respuestas tomadas del entrenamiento del agente (citas y visita, pagos y precios, exámenes y cirugía), horarios de visita a hospitalizados, vacantes de Recursos Humanos y quejas (PQRSF). Solo da precio de valoración inicial y Plan Preventivo; agendar y todo lo que requiera una persona remite al WhatsApp del call center con su horario.
-- **Urgencias:** dirección de Santa Bárbara + regla de dos números (turno de la asesora / recepción fuera de turno).
-- Límites de Meta respetados (ver `01`). No ofrece médico a domicilio.
+**Cómo trabaja hoy:**
+- **Primer mensaje:** responde la pregunta y al final agrega el aviso corto de tratamiento de datos. En el segundo pide nombre, mascota y celular. Tutea, con tono cercano y sin adular.
+- **Precios:** los mismos que da la asesora. Agendar y todo lo que requiera una persona se remite al WhatsApp del call center.
+- **Urgencias:** da siempre la dirección de Santa Bárbara y el contacto de recepción. Un **bot de respaldo** detecta palabras clave (golpe, herida, veneno, convulsión…), espera 45 segundos y solo responde si el agente no lo hizo.
+- **Conocimiento (22/12):** base única de diez fuentes por tema, armada con respuestas reales del call center, más perfiles de laboratorio y calendario de festivos. Las fuentes anteriores quedan apagadas, no borradas.
 
-**Agente de IA (Kommo):** sigue desactivado por presupuesto de créditos; se entrena en paralelo (30 pautas) y hay plan de cambio y 20 pruebas críticas listos. Un bot en la conversación bloquea al agente: al aprobar créditos se apaga el v3 y se reactiva el agente. *Dato clave (2/12):* el tráfico real por mensajes privados de IG/FB es mínimo (114 mensajes en 6 días, 2 clientes reales) frente a ≈ 2.500 por WhatsApp → el argumento de presupuesto debe apuntar a un **piloto en el WhatsApp del call center**, no a redes.
+**Lecciones de configuración en Kommo:**
+- Las **reglas y sus acciones mandan sobre las pautas**, y las fuentes también pesan más: si el agente insiste en un dato, buscarlo ahí primero.
+- Un caso especial (por ejemplo, el orden de las sedes) necesita su propia regla con una condición precisa; con pautas solas acertaba 1 de 3 veces.
+- En chats de prueba muy largos llegó a inventar teléfonos: los números exactos van escritos en el rol.
+- Un disparador de cierre automático pensado para redes cerró 12 conversaciones de WhatsApp al guardarlo. Se retiró en un minuto: probar todo disparador sobre un lead de prueba.
+- Al editar etiquetas por API, agregar o quitar de a una; reemplazar la lista borra las demás.
 
-**Alternativa evaluada (26/11): asistente con la API de Claude.** Prototipo de 20 preguntas con dos modelos: el mayor cumplió las 20 reglas; el menor falló ≈ 3. Costo calculado (no medido) muy inferior al del agente actual. Falta medir con clave de prueba, verificar la llamada externa desde Kommo y el silencio cuando atiende la asesora. Requiere autorización de gerencia (Ley 1581). Decisión entre créditos, asistente propio o cambio de CRM: gerencia.
+**Riesgos abiertos:** el filtro de contenido de Kommo bloquea algunos mensajes de urgencia ("atropellado", "se fracturó") y el agente no los contesta; el bot debería cubrirlos (falta probar ese caso) y tiene una pausa mínima de 5 minutos entre disparos. Falta validar varios casos con mensajes reales antes de pasar a WhatsApp.
+
+**Alternativas evaluadas:** un asistente propio con la API de Claude (prototipo de 20 preguntas, 26/11; costo calculado menor, sin medir) y una plataforma externa de contact center con agentes de IA (diciembre). Ninguna tiene decisión.
 
 ## 4. Agente de la Tienda de Mascotas (HUBU), en producción desde el 5/11
 
@@ -53,7 +60,9 @@ flowchart LR
 **Base de conocimiento:** 25 categorías de 100 conversaciones anonimizadas de Kommo + 35 conversaciones de la línea de la tienda (12.438 mensajes, 2020–2026). Hallazgo: el volumen más repetitivo no son las citas sino **magistrales, productos y domicilios**, atendidos 100 % por personas. Reglas de negocio: magistral = fórmula legible, cotización con laboratorio externo y pago anticipado; los descuentos del plan no cubren magistrales; domicilio requiere dirección y datos de facturación.
 
 **Resultados:** primer corte (5–9/11): 37 conversaciones, agente respondió 62 %, pasó 65 % de las atendidas, 1 dato inventado (clínica inexistente → regla de oro). Revisión 18–24/11 (61 conversaciones): 0 datos inventados, 0 dosis, mediana de primera respuesta humana en horario 16 min.
-**Hallazgo central: el cuello de botella no es el agente sino la operación humana** — traspasos sin respuesta, traspasos del domingo con 16–25 h de espera, saludo automático con horario viejo, un reclamo tratado como pregunta, promesas de gestiones que el agente no controla, afirmación errónea de atención 24/7, lista de números excluidos vacía.
+**Hallazgo central: el cuello de botella no es el agente sino la operación humana** — traspasos sin respuesta, traspasos del domingo con 16–25 h de espera, saludo automático con horario viejo, un reclamo tratado como pregunta y promesas de gestiones que el agente no controla.
+**Interrupción (26/11 al 21/12):** la línea dejó de sincronizar con la bandeja y el agente no recibió mensajes durante 25 días, aunque los paneles la mostraban conectada. Se reconectó el 21/12; lo que entró en ese lapso no se recuperó. Al 22/12, 40 conversaciones nuevas y mediana de 10 min entre el traspaso y la respuesta humana. *Lección: vigilar los mensajes entrantes por día, no el estado "conectado".*
+**Correcciones pendientes del agente:** horario del call center, regla de urgencias por turno, no contestar "gracias" cuando ya atiende una persona, lista de números excluidos y qué hacer ante una imagen sin texto.
 **Cruce con el agente de Kommo (24/11):** a Kommo falta llevar la pauta de quejas; a la tienda, no responder a "ok"/emojis, regla de proveedores y no prometer gestiones. Pendiente: criterio único de "nuestra asesora" frente a "asesora humana".
 
 ## 5. QVET (firma digital y WhatsApp API)

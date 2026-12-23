@@ -13,7 +13,7 @@
 - **Medición:** GA4 con eventos clave, Tag Manager, estándar de UTM y etiquetas de origen en Kommo.
 - **CRM:** Kommo reactivado como sistema de medición; embudo único; **cruce nocturno con el call center** (Apps Script y Python, en `scripts/`) que mueve etapas y carga ventas para calcular costo por paciente.
 - **Pauta con reglas de corte** declaradas de antemano, y diagnóstico de que las "conversiones" de plataforma no eran pacientes.
-- **Agentes de IA:** agente de atención en producción para la Tienda de Mascotas (desde el 5/11), piloto de agente y bot en redes, evaluación de un asistente con la API de Claude, batería de pruebas.
+- **Agentes de IA:** agente de atención en producción para la Tienda de Mascotas (desde el 5/11), agente de IA en redes con bot de respaldo para urgencias (piloto desde el 21/12), evaluación de un asistente con la API de Claude, batería de pruebas.
 - **Web y SEO:** datos reales de GA4 y Search Console, rediseño de tres sedes, plan de velocidad.
 
 ## Caso: un agente de IA de atención por WhatsApp, de los datos a producción

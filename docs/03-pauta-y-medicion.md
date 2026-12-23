@@ -1,6 +1,6 @@
 # 03 · Pauta (Google Ads y Meta), canal DiDi y medición
 
-*Corte: 3 de diciembre de 2026. Las cifras de gasto por campaña viven en los informes internos del proyecto; aquí quedan decisiones, aprendizajes y estado.*
+*Corte: 23 de diciembre de 2026. Las cifras de gasto por campaña viven en los informes internos del proyecto; aquí quedan decisiones, aprendizajes y estado.*
 
 ## 1. Reglas de la pauta
 
@@ -8,7 +8,7 @@
 - **Google Ads:** nada automático ni programado sin autorización; los cambios se hacen uno a uno, con autorización previa, y se documentan el mismo día. Antes de proponer un cambio se revisa qué se hizo y qué se revirtió.
 - **Un solo KPI de negocio:** consultas y citas atribuibles frente al costo (cruzando con Kommo y la factura). Las "conversiones" de plataforma no son pacientes.
 - **Declarar antes de gastar** qué resultado justifica seguir y cuándo se detiene (regla de corte). Verificar tras publicar que Meta no haya cambiado presupuestos por su cuenta.
-- Etiquetas de origen uniformes entre canales y Kommo (`G-URGENCIAS`, `G-DEMANDGEN`, `META-…`). Nunca usar la línea de QVET en anuncios.
+- Etiquetas de origen uniformes entre canales y Kommo (`G-URGENCIAS`, `G-VIAJES`, `G-SITIO`, `META-…`). Nunca usar la línea de QVET en anuncios.
 
 ## 2. Google Ads
 
@@ -21,22 +21,27 @@
 | 17/11 | El clic a WhatsApp pasa a **conversión principal** | La puja no tenía señal: Google mostraba cero conversiones mientras Kommo recibía leads |
 | 24/11 | Cruce con Kommo: costo por lead etiquetado de Urgencias muy inferior al costo por "conversión" de Google; Demand Gen: 0 leads etiquetados | El respaldo real de una campaña son los leads en Kommo |
 | 26/11 | Demand Gen se pausa al terminar el bono | Nada con fondos propios sin decisión de gerencia |
-| 1/12 | Search Urgencias sigue encendida en diciembre con su presupuesto base; **revisión el 15/12: si no hay citas atribuibles, se pausa** | Los fondos de la cuenta (prepago) son limitados; recargar requiere gerencia |
+| 1/12 | Search Urgencias sigue encendida en diciembre con su presupuesto base; revisión prevista para el 15/12 | La revisión no se hizo ese día; la reemplazó la auditoría del 21/12 |
+| 21/12 | **Auditoría y ajuste de Urgencias:** puja a Maximizar conversiones sin CPA objetivo, llamadas de 60 s o más como conversión, 32 negativas nuevas, anuncios completados, enlaces automáticos de Google apagados y ubicación solo de Santa Bárbara | Google contaba cerca del doble de contactos que Kommo; la campaña mostraba también las fichas de Chicó y de la Tienda. No se toca hasta el **4/1/2027** |
+| 21/12 | Se publica **Search "Viajes con mascotas"** (certificado, vacunas y revisión; ambas sedes; hasta el 20/1) | Página propia, texto de WhatsApp propio y etiqueta `G-VIAJES`, probada de punta a punta el mismo día |
 
-**Hallazgos de calidad del tráfico (Urgencias v2):** cerca de dos tercios del gasto va a intención correcta; el resto, a zonas lejanas, marca, competidores y "a domicilio". Pendientes con autorización: negativas, texto de anuncio coherente con "ir a Santa Bárbara", no aplicar la recomendación automática de CPA ni "Máximo rendimiento".
-**Cobertura humana:** 4 de cada 5 leads de Urgencias llegan fuera del horario de la asesora; por eso la respuesta automática y la regla de dos números (ver `04`) son parte de la pauta.
+**Resultado de diciembre (lectura 22/12):** 31 leads `G-URGENCIAS` en Kommo y ninguna cita ni venta de esos leads. La cifra no prueba que no haya pacientes: las urgencias entran por recepción, que no registra el origen. Viajes todavía no tiene datos suficientes para juzgarla.
+**Calidad del tráfico:** cerca de la mitad del gasto va a búsquedas que Google no muestra; entre las visibles había competidores, barrios lejanos y "gratuito", ya excluidos. No aplicar las recomendaciones automáticas (Máximo rendimiento, IA Max, concordancia amplia, CPA objetivo).
+**Cobertura humana:** más de 4 de cada 5 leads de Urgencias llegan fuera del horario de la asesora (26 de 31 en diciembre); por eso la respuesta automática y la regla de dos números (ver `04`) son parte de la pauta.
 
 ## 3. Meta Ads
 
 - **Jun–jul (Tienda de Mascotas, Rappi, Semana del Perro):** solo ≈ 27 % de las conversaciones llegaban a registrarse como lead. *El cuello de botella era la fuga entre conversación y seguimiento, no la demanda.*
 - **Reconocimiento (28/10):** alcance muy superior al planeado, pero >90 % del gasto fue a Facebook (la red más pequeña) y casi no movió seguidores. Se corrigió con ubicaciones manuales y fecha de fin. *Declarar el éxito de antemano.*
 - **Noviembre:** "Valoración" (leads, 17–20/11) → 37 clics, 2 conversaciones, 0 citas → pausada. "Seguidores" (desde 20/11) → pausada el 26/11 para liberar presupuesto. **"Gabrica 15 %"** (Tiendas de Mascotas, 27–28/11, dos conjuntos con destino al WhatsApp de cada tienda y texto precargado por tienda): 3 conversaciones, sin ventas confirmadas.
-- **Estado 1/12:** ninguna campaña entrega. La cuenta publicitaria quedó **inhabilitada por un pago pendiente** (sin método de pago registrado); pagar requiere gerencia. Hay campañas antiguas con el interruptor encendido que podrían reactivarse al arreglar el pago: apagarlas antes.
+- **Estado 22/12:** ninguna campaña entrega y las antiguas figuran como completadas, así que ya no se ve riesgo de que se reactiven solas. El estado de pagos de la cuenta está sin verificar. Hay una campaña navideña en preparación, sin aprobar.
 - **Lecciones:** una conversación en WhatsApp no es una cita; la página puente de la tienda ya se probó y no funcionó; al conectar un número, Meta puede reasignar el conjunto y reiniciar fechas: revisar todo.
 
 ## 4. Canal DiDi (comercio electrónico de terceros)
 
-Vía manual (se descartó la API el 4/11), arrancando con la Tienda de Mascotas de Santa Bárbara y luego Chicó. Catálogo propio de 782 productos con imagen; conciliar con la plataforma los ≈ 772 artículos cargados. Horario igual al de las asesoras de cada tienda; portadas con fachada Dover enviadas a revisión (26/11). **Pendientes:** festivos, contrato y datos de pago (Dirección Administrativa), stock y precios reales.
+Vía manual (se descartó la API el 4/11), con las Tiendas de Mascotas de Santa Bárbara y Chicó y el mismo catálogo (≈ 772 artículos cargados). Horario igual al de las asesoras de cada tienda.
+
+**Auditoría del 18/12:** 77 visitas, 7 carritos y 3 pedidos pagados en 30 días. *El problema es la exposición, no la conversión.* Se activó la prueba gratuita de anuncios, que **vence hacia el 25/12**: hay que decidir si se pausa o se mantiene. **Pendientes:** programa de impulso (lo debe activar DiDi), festivos, contrato y datos de pago (Dirección Administrativa) y stock real.
 
 ## 5. Medición
 
@@ -47,7 +52,7 @@ Vía manual (se descartó la API el 4/11), arrancando con la Tienda de Mascotas 
 
 **Estándar de UTM v1.0** (minúsculas, sin tildes; nunca en enlaces internos del sitio; Google Ads usa etiquetado automático): `utm_source` ∈ instagram, facebook, tiktok, linkedin, linktree, gbp, whatsapp_difusion, correo · `utm_medium` ∈ social, paid_social, referral, email · `utm_campaign` = `aamm_tema` (p. ej. `2611_urgencias`) · `utm_content` = formato/ubicación. Aplicación pendiente de aprobación.
 
-**Cadena objetivo:** campaña o publicación → clic en el sitio → mensaje de WhatsApp con texto de origen → lead en Kommo con etiquetas → cita y venta cargadas por el call center (cruce nocturno, ver `scripts/`) → costo por paciente. El eslabón que falta es medir **citas por campaña**: depende de que el call center marque etapas en Kommo.
+**Cadena objetivo:** campaña o publicación → clic en el sitio → mensaje de WhatsApp con texto de origen → lead en Kommo con etiquetas → cita y venta cargadas por el call center (cruce nocturno, ver `scripts/`) → costo por paciente. El eslabón que falta es medir **citas por campaña**: tras el cruce del 21/12, cerca del 85 % de las ventas con origen Google no trae etiqueta de campaña, y las urgencias que atiende recepción no quedan registradas.
 
 **Devolver ventas a Google Ads (evaluado 10/11):** desde el 15/6/2026 la importación offline pasó a la Data Manager API; se recomienda empezar con conversiones mejoradas para clientes potenciales (teléfono o correo con hash). No se instaló nada; prototipo pendiente.
 

@@ -34,7 +34,7 @@
 ## 2. Pendientes por prioridad
 
 **Alta**
-1. **DiDi:** decidir si se pausan o se mantienen los anuncios antes de que termine la prueba gratuita (≈ 25/12).
+1. **DiDi:** confirmar que los anuncios quedaron en pausa antes de que termine la prueba gratuita (≈ 25/12); se retoman solo si gerencia autoriza presupuesto.
 2. **Pauta de Google:** asegurar fondos para que Urgencias y Viajes no se detengan en temporada (gerencia); lectura de Urgencias sin cambios el 28/12 y evaluación el **4/1**; revisión de Viajes el 28/12 y el 13/1, cierre el 20/1.
 3. **Medir pacientes:** que recepción de Santa Bárbara pregunte y registre "¿cómo nos encontró?", que el call center marque etapas en Kommo y que las ventas de Google lleven etiqueta de campaña.
 4. **Agente de Kommo:** terminar las pruebas con mensajes reales, cubrir los mensajes que bloquea el filtro y pasar al WhatsApp del call center. Confirmar si cambian las tarifas en enero.

@@ -13,7 +13,7 @@ Memoria institucional y fuente de verdad del ecosistema digital de **Clínica Do
 | Si quieres saber… | Lee |
 |---|---|
 | Qué es Dover hoy: sedes, canales, equipo, reglas de marca y seguridad | [`docs/01-contexto-y-reglas.md`](docs/01-contexto-y-reglas.md) |
-| Qué se decidió y por qué (52 decisiones) | [`docs/02-decisiones.md`](docs/02-decisiones.md) |
+| Qué se decidió y por qué (53 decisiones) | [`docs/02-decisiones.md`](docs/02-decisiones.md) |
 | Google Ads, Meta, canal DiDi, GA4, UTM y KPIs | [`docs/03-pauta-y-medicion.md`](docs/03-pauta-y-medicion.md) |
 | Kommo, bot, agentes de IA (redes y Tienda de Mascotas), QVET | [`docs/04-crm-y-agentes-ia.md`](docs/04-crm-y-agentes-ia.md) |
 | Sitio web, rendimiento y SEO | [`docs/05-web-y-seo.md`](docs/05-web-y-seo.md) |

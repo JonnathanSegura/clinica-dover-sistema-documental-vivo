@@ -54,6 +54,7 @@
 | 50 | El agente puede dar los mismos precios que da la asesora | Con solo tres precios remitía casi todo a una persona | Reemplaza la regla del 21/12; siempre con la valoración primero cuando aplica | Vigente desde 22/12/2026 |
 | 51 | Santa Bárbara y Chicó se ofrecen primero; la sede de la alianza, solo en los casos definidos | Orden claro para agente, bot y asesora | Precisa la decisión #14 (ver `01-contexto-y-reglas.md`) | Vigente desde 22/12/2026 |
 | 52 | Una urgencia recibe una sola respuesta: contesta el agente y el bot solo entra si el agente no lo hizo | El cliente recibía dos mensajes | Coordinación por etiqueta con espera de 45 s | Aplicada 22/12/2026 |
+| 53 | Pausar los anuncios de DiDi al terminar la prueba gratuita | Después de la prueba el costo se descuenta de las ventas y no hay presupuesto autorizado | Se retoman si gerencia lo autoriza | Decidida 23/12/2026 |
 
 ## Nota sobre nombres
 
@@ -61,4 +62,4 @@ Los nombres del equipo comercial se anonimizan en este repositorio público (ver
 
 ## Fuente
 
-Histórico maestro (`../archivo/historico-maestro-2026.md`, sección 27 para las decisiones 1–8) y registros de ejecución de octubre–diciembre de 2026 (decisiones 9–52).
+Histórico maestro (`../archivo/historico-maestro-2026.md`, sección 27 para las decisiones 1–8) y registros de ejecución de octubre–diciembre de 2026 (decisiones 9–53).

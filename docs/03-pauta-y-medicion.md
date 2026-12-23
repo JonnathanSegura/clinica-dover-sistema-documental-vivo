@@ -41,7 +41,7 @@
 
 Vía manual (se descartó la API el 4/11), con las Tiendas de Mascotas de Santa Bárbara y Chicó y el mismo catálogo (≈ 772 artículos cargados). Horario igual al de las asesoras de cada tienda.
 
-**Auditoría del 18/12:** 77 visitas, 7 carritos y 3 pedidos pagados en 30 días. *El problema es la exposición, no la conversión.* Se activó la prueba gratuita de anuncios, que **vence hacia el 25/12**: hay que decidir si se pausa o se mantiene. **Pendientes:** programa de impulso (lo debe activar DiDi), festivos, contrato y datos de pago (Dirección Administrativa) y stock real.
+**Auditoría del 18/12:** 77 visitas, 7 carritos y 3 pedidos pagados en 30 días. *El problema es la exposición, no la conversión.* Se activó la prueba gratuita de anuncios, que vence hacia el 25/12. **Decisión del 23/12:** pausar los anuncios hasta que gerencia autorice presupuesto. **Pendientes:** programa de impulso (lo debe activar DiDi), festivos, contrato y datos de pago (Dirección Administrativa) y stock real.
 
 ## 5. Medición
 

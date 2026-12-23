@@ -1,6 +1,6 @@
 # 05 · Sitio web (dover.com.co) y SEO
 
-*Corte: 3 de diciembre de 2026. Stack: WordPress, Elementor, WooCommerce, LiteSpeed (purgar tras guardar un fragmento de WPCode), Redirection, Yoast.*
+*Corte: 23 de diciembre de 2026. Stack: WordPress, Elementor, WooCommerce, LiteSpeed (purgar tras guardar un fragmento de WPCode), Redirection, Yoast.*
 
 ## 1. Reglas del sitio
 
@@ -34,7 +34,8 @@ Hasta agosto las decisiones se tomaban sin datos; desde septiembre se conectaron
 - **Chicó (13/11):** servicios alineados con la operación real (se quitan cirugía, profilaxis e imágenes; se agregan nutrición, ortopedia y odontología). Riesgo: esos servicios dejaron de verse en la página general → vigilar posiciones 2–4 semanas y evaluar páginas propias.
 - **Tienda de Mascotas web:** un solo inventario (≈ 638 productos) con botón que abre WhatsApp con doble opción de sede; sin carrito ni pago en la web.
 - **Botones contextuales (5/11):** un botón por sección con texto según el contexto, en lugar de dos flotantes; 0 botones fuera de regla en las páginas clave.
-- **Identidad en buscadores:** favicon de 512 px, logo en datos estructurados, imagen social de la fachada (12/11). **Detalle de marca (20/11):** el perro del logo camina hacia el buscador al cargar (una vez por visita, respeta "reducir movimiento"). **Diciembre:** ambiente navideño en el sitio.
+- **Identidad en buscadores:** favicon de 512 px, logo en datos estructurados, imagen social de la fachada (12/11). **Detalle de marca (20/11):** el perro del logo camina hacia el buscador al cargar (una vez por visita, respeta "reducir movimiento"). **Diciembre:** ambiente navideño preparado en modo de prueba (2/12), con apagado automático el 7/1; retirar el código después de esa fecha. Logo corregido en las páginas internas (3/12).
+- **Certificados de viaje (21/12):** la página se ajustó como destino de la campaña de viajes, con información general (los requisitos los da la asesora), foto y botón propios. Los enlaces de WhatsApp cambian su texto según la campaña de origen; revisado en escritorio, tablet y móvil.
 - Staging fallido en el hosting (28/10): se trabaja con borradores privados en producción y respaldo previo.
 
 ## 5. Pendientes técnicos

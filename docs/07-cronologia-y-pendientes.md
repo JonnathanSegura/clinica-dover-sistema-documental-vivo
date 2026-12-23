@@ -1,6 +1,6 @@
 # 07 · Cronología y pendientes
 
-*Corte: 3 de diciembre de 2026. Cuando un pendiente se completa se elimina de aquí y, si aporta valor, queda en la cronología.*
+*Corte: 23 de diciembre de 2026. Cuando un pendiente se completa se elimina de aquí y, si aporta valor, queda en la cronología.*
 
 ## 1. Cronología (hitos)
 
@@ -24,23 +24,29 @@
 | 26/11 | Pauta / IA | Se pausan Demand Gen y Seguidores; campaña Gabrica 15 % (27–28/11); prototipo de asistente con la API de Claude |
 | 1/12 | Pauta | Search Urgencias sigue en diciembre con presupuesto base y revisión el 15/12; la cuenta de Meta aparece inhabilitada por pago pendiente |
 | 2/12 | CRM | Bot v3 con enrutador de palabras clave; cruce nocturno valida el canal; plan de cambio bot → agente con 20 pruebas críticas |
-| 3/12 | CRM | Demo de HubSpot con el proveedor (SMK) |
+| 3/12 | CRM / Web | Demo de HubSpot con el proveedor; logo corregido en páginas internas; consolidación de este repositorio |
+| 18/12 | Reputación / DiDi | Se deja la herramienta externa de reseñas; auditoría de DiDi (falta exposición) y prueba gratuita de anuncios |
+| 21/12 | Pauta | Auditoría y ajuste de Search Urgencias; se publica Search "Viajes con mascotas" con página y etiqueta propias |
+| 21/12 | CRM / IA | **El agente de IA vuelve a Instagram y Facebook**; se corrige el cruce nocturno (266 cambios aplicados); se reconecta la línea de la Tienda de Mascotas |
+| 21/12 | Reputación | Corrección de las tres fichas de Google |
+| 22/12 | IA | Base de conocimiento única del agente, regla de sedes, precios de la asesora y una sola respuesta por urgencia |
 
 ## 2. Pendientes por prioridad
 
 **Alta**
-1. **Decisión de gerencia sobre la IA conversacional:** créditos del agente, asistente propio con la API de Claude (medir costo real con una clave de prueba) o cambio de CRM tras la demo. Mientras tanto opera el bot v3; el piloto debería apuntar al WhatsApp del call center.
-2. **Pauta:** definir el tope de diciembre; recarga de fondos de Google y pago pendiente de Meta (gerencia); apagar campañas antiguas de Meta con interruptor encendido antes de arreglar el pago; revisión de Search Urgencias el 15/12.
-3. **Medir pacientes:** que el call center marque etapas y citas en Kommo; revisar `Log_Cruce` tras la corrección del 2/12; vigilar el formato "MES AÑO" de la pestaña mensual.
-4. **Agente de la Tienda:** responder traspasos sin respuesta, definir quién atiende los de domingo, corregir el saludo con horario viejo, quitar promesas de gestiones, reglas de reclamos y proveedores, números excluidos, batería de 20 frases antes de cada publicación.
-5. **Bot v3:** pruebas en vivo (comentario de FB, pasantía, emoji solo), revisión semanal de `sin-entender`, ramas nuevas (pagos, resultados, certificado, médico específico, queja); en el agente: pauta de quejas y probar urgencias fuera de horario; corregir horarios viejos en fuentes de conocimiento.
-6. **Reputación (antes de fin de diciembre):** exportar Insights, montar la hoja y el flujo semanal, aprobar borradores, reactivar publicaciones de Google, responder a mano las 5★ antiguas de Facebook.
+1. **DiDi:** confirmar que los anuncios quedaron en pausa antes de que termine la prueba gratuita (≈ 25/12); se retoman solo si gerencia autoriza presupuesto.
+2. **Pauta de Google:** asegurar fondos para que Urgencias y Viajes no se detengan en temporada (gerencia); lectura de Urgencias sin cambios el 28/12 y evaluación el **4/1**; revisión de Viajes el 28/12 y el 13/1, cierre el 20/1.
+3. **Medir pacientes:** que recepción de Santa Bárbara pregunte y registre "¿cómo nos encontró?", que el call center marque etapas en Kommo y que las ventas de Google lleven etiqueta de campaña.
+4. **Agente de Kommo:** terminar las pruebas con mensajes reales, cubrir los mensajes que bloquea el filtro y pasar al WhatsApp del call center. Confirmar si cambian las tarifas en enero.
+5. **Agente de la Tienda:** cargar las correcciones pendientes, crear una alerta de "cero mensajes" y definir quién atiende los traspasos.
 
 **Media**
-- Barrer el horario nuevo del call center en Google Business Profile, Meta, WhatsApp Business y plantillas; actualizar Google Business Profile, Linktree y redes con los servicios de Chicó.
+- Barrer el horario nuevo del call center en Meta, WhatsApp Business y plantillas; actualizar Linktree y redes con los servicios de Chicó.
+- Meta: verificar el estado de pagos y definir la campaña navideña. Plan de "regreso de vacaciones" después del 20/1.
+- Reputación: confirmar los cambios de las fichas, reactivar publicaciones y horario de fin de año.
 - Sitio: línea base de velocidad y fases 1–3, ALT, Open Graph, unificar fichas de Google, páginas locales, vigilar posiciones tras el cambio de Chicó.
-- DiDi: conciliar catálogo, festivos, contrato y pagos, stock real. Indexación de las tiendas en la plataforma de domicilios.
-- Campaña de reseñas por QR/WhatsApp (falta base con consentimiento). Aplicar el estándar de UTM. Negativas en Urgencias. Prototipo de devolución de ventas a Google Ads (Data Manager API).
+- DiDi: festivos, contrato y pagos, stock real. Indexación de las tiendas en la plataforma de domicilios.
+- Campaña de reseñas por QR/WhatsApp (falta base con consentimiento). Aplicar el estándar de UTM. Prototipo de devolución de ventas a Google Ads (Data Manager API).
 - Decisión legal de gerencia sobre la autorización de datos.
 
 **Sin actualización reciente (verificar vigencia):** QVET (arquitectura, piloto, plantillas, capacitación), taxonomía de WooCommerce, permisos de backups, lectura de datos publicitarios con conector (pausada por límite de plan).

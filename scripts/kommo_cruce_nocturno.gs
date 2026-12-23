@@ -20,8 +20,9 @@
  *
  * Nota: la versión en producción agrega (a) una regla de fecha —una fila del call center solo
  * cuenta si su fecha es >= a la creación del lead menos 1 día, para no atribuir ventas de clientes
- * recurrentes a leads nuevos— y (b) reintentos ante errores transitorios de red. Esta copia es la
- * versión base documentada el 23/10/2026.
+ * recurrentes a leads nuevos—, (b) reintentos ante errores transitorios de red, (c) validación del
+ * canal de la fila frente al origen del lead y (d) lectura de fechas en número de serie de Sheets
+ * (21/12/2026). Esta copia es la versión base documentada el 23/10/2026.
  */
 var MAPA = { 'venta': 'ganado', 'venta sin cobro': 'ganado', 'no asiste': 'perdido',
              'negociacion': 'conv', 'negociación': 'conv' };

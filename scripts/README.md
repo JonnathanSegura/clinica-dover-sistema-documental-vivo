@@ -25,7 +25,15 @@ El call center responde por WhatsApp desde la app y registra sus resultados en u
 - Un error de selección en el editor ejecutó una vez la función en modo `APLICAR` en vez de instalar el disparador. El resultado coincidía con la simulación, pero quedó como práctica: **verificar el nombre de la función antes de pulsar Ejecutar**.
 - El token de larga duración lo crea y pega el responsable; no se registra en ningún documento.
 
+## Lecciones documentadas (diciembre 2026)
+
+- El cruce estuvo en "sin cambios" del 1 al 20/12 sin que nadie lo notara. **Causa principal:** la hoja empezó a entregar las fechas como número de serie de Sheets y la función de fechas las descartaba. **Causa secundaria:** la validación de canal del 2/12 bloqueaba las filas de WhatsApp, que son el medio de casi todos los leads, no su origen.
+- Corregido el 21/12: acepta números de serie y solo bloquea filas de otro canal (por ejemplo, Meta) contra un lead de Google. Se probó con una función de solo lógica y una simulación antes de aplicar.
+- **Vigilar la ausencia de cambios:** varios días seguidos sin movimientos es una falla hasta que se demuestre lo contrario.
+
 ## Pendiente conocido
+
+- Publicar aquí la versión en producción del `.gs`, sin identificadores: esta copia es la versión base y no incluye la regla de fecha, los reintentos ni la validación de canal.
 
 - Pedir al call center una columna "ID del lead en Kommo" para reemplazar o reforzar la llave por teléfono.
 - Desde el 9/11/2026 el call center diligencia directamente en Kommo (un lead por cita); cuando eso se consolide, este cruce pasa a ser verificación y no fuente de datos.

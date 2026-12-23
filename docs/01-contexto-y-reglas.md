@@ -1,6 +1,6 @@
 # 01 · Contexto vigente y reglas de trabajo
 
-*Corte: 3 de diciembre de 2026. Este es el documento de partida: qué es Dover hoy y qué reglas aplican a todo lo demás.*
+*Corte: 23 de diciembre de 2026. Este es el documento de partida: qué es Dover hoy y qué reglas aplican a todo lo demás.*
 
 ## 1. La organización
 
@@ -8,12 +8,14 @@ Clínica Dover es una clínica veterinaria premium de Bogotá con tres sedes y d
 
 | Sede | Enfoque | Notas clave |
 |---|---|---|
-| **Santa Bárbara** (Calle 126A # 7-98) | Urgencias 24/7 sin cita, medicina general e interna, hospitalización, cirugía, diagnóstico, laboratorio, Tienda de Mascotas | Única sede con urgencias. Escribir siempre "Santa Bárbara" con tilde |
-| **Chicó** (Cl. 97A # 9-82) | Medicina preventiva, nutrición, ortopedia y odontología; Tienda de Mascotas. Lunes a sábado, 7 a. m.–7 p. m. | Sin laboratorio, imágenes, cirugía ni esterilización: esos servicios van a Santa Bárbara |
-| **Dover \| Bivett de la 116** (Calle 116 # 16-8) | Neurología y oncología (alianza) | Abrió el 26/10/2026. Marca y pauta las lleva Bivett; Dover solo la nombra en lo propio de la alianza |
+| **Santa Bárbara** (Calle 126A # 7-98) | Urgencias 24/7 sin cita (también de ojos), medicina general e interna, dermatología, cardiología, hospitalización, cirugía, diagnóstico, laboratorio, Tienda de Mascotas | Única sede con urgencias. Escribir siempre "Santa Bárbara" con tilde |
+| **Chicó** (Cl. 97A # 9-82) | Medicina preventiva, nutrición, ortopedia y odontología; Tienda de Mascotas. Lunes a sábado, 7 a. m.–7 p. m. | Sin urgencias, laboratorio, imágenes, cirugía ni esterilización: esos servicios van a Santa Bárbara |
+| **Dover \| Bivett de la 116** (Calle 116 # 16-8) | Neurología, oncología y resonancia (alianza) | Abrió el 26/10/2026. Marca y pauta las lleva Bivett; Dover solo la nombra en lo propio de la alianza |
 
 **Reglas de servicios (valen para cualquier canal público):**
-- Urgencias = solo Santa Bárbara. Neurología y oncología = solo en relación con la sede de la alianza.
+- Urgencias = solo Santa Bárbara. Neurología, oncología y resonancia = solo en relación con la sede de la alianza.
+- **Orden de las sedes (22/12):** Santa Bárbara y Chicó son siempre la primera opción. La sede de la alianza se ofrece directamente solo para neurología, oncología, resonancia y sus médicos; para un servicio general, solo si el cliente la nombra. Se escribe siempre "Dover | Bivett de la 116", completo.
+- Las citas de oftalmología, ortopedia y nutrición especializada, y las solicitudes de historia clínica, facturas y fórmulas, las recibe el coordinador administrativo.
 - No existen peluquería, baño, spa ni médico a domicilio. El domicilio es solo de productos de las Tiendas de Mascotas.
 - Se dice "Tienda de Mascotas", nunca "Pet Center" ni "farmacia".
 - Plan Dover fuera de pauta; Plan Preventivo aplica en Santa Bárbara y Chicó.
@@ -45,7 +47,7 @@ Clínica Dover es una clínica veterinaria premium de Bogotá con tres sedes y d
 
 ## 3. Reglas de marca y de textos al cliente
 
-- **Tono:** cálido e institucional, firmado "Equipo Clínica Dover"; sin precios, promesas ni datos clínicos.
+- **Tono:** cálido e institucional, firmado "Equipo Clínica Dover"; sin precios, promesas ni datos clínicos. *Excepción (22/12):* en mensajes privados, el agente de IA puede dar los mismos precios que da la asesora.
 - **"Nuestra asesora", sin nombre propio** en todo texto al cliente. Todo número de WhatsApp lleva su enlace `wa.me`.
 - **Límites de Meta (Instagram/Facebook):** mensaje con botones ≤ 80 caracteres; rótulo de botón ≤ 20 (máx. 3 botones); texto sin botones ≈ 800.
 - **Checklist antes de cargar un texto:** buscar el nombre de la asesora (0 resultados), revisar todos los bloques/fuentes, verificar límites, probar en canal real o vista previa y anotarlo.

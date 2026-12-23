@@ -4,7 +4,7 @@ Memoria institucional y fuente de verdad del ecosistema digital de **Clínica Do
 
 **Objetivo del proyecto:** captar más pacientes con **trazabilidad de punta a punta** (anuncio → conversación → cita → factura), convertir mejor y operar un ecosistema digital medible, documentado y cada vez más automatizado.
 
-**Última actualización:** 3 de diciembre de 2026 · **Periodo documentado:** mayo–diciembre de 2026.
+**Última actualización:** 23 de diciembre de 2026 · **Periodo documentado:** mayo–diciembre de 2026.
 
 > *Marketing genera oportunidades, comercial convierte, operación retiene.*
 
@@ -13,7 +13,7 @@ Memoria institucional y fuente de verdad del ecosistema digital de **Clínica Do
 | Si quieres saber… | Lee |
 |---|---|
 | Qué es Dover hoy: sedes, canales, equipo, reglas de marca y seguridad | [`docs/01-contexto-y-reglas.md`](docs/01-contexto-y-reglas.md) |
-| Qué se decidió y por qué (41 decisiones) | [`docs/02-decisiones.md`](docs/02-decisiones.md) |
+| Qué se decidió y por qué (53 decisiones) | [`docs/02-decisiones.md`](docs/02-decisiones.md) |
 | Google Ads, Meta, canal DiDi, GA4, UTM y KPIs | [`docs/03-pauta-y-medicion.md`](docs/03-pauta-y-medicion.md) |
 | Kommo, bot, agentes de IA (redes y Tienda de Mascotas), QVET | [`docs/04-crm-y-agentes-ia.md`](docs/04-crm-y-agentes-ia.md) |
 | Sitio web, rendimiento y SEO | [`docs/05-web-y-seo.md`](docs/05-web-y-seo.md) |
@@ -26,12 +26,12 @@ Memoria institucional y fuente de verdad del ecosistema digital de **Clínica Do
 
 **Si llegas por primera vez:** lee `01` (10 minutos), luego `07` para el estado actual y los pendientes.
 
-## Estado en una mirada (3/12/2026)
+## Estado en una mirada (23/12/2026)
 
-- **Medición:** Kommo funciona como sistema de medición con embudo único, etiquetas de origen y cruce nocturno con el call center. Falta el eslabón final: citas por campaña, que depende de que el call center marque etapas.
-- **Pauta:** una sola campaña activa (Google Search Urgencias) con revisión el 15/12; Meta sin entrega por un pago pendiente de la cuenta.
-- **IA:** agente en producción en la Tienda de Mascotas; en redes responde el bot v3 mientras gerencia decide entre créditos, un asistente propio con la API de Claude o un cambio de CRM.
-- **Reputación:** la herramienta de reseñas termina a fin de diciembre; plan de salida en curso.
+- **Medición:** el cruce nocturno volvió a mover etapas el 21/12, tras corregir dos fallas que lo tenían "sin cambios". El eslabón que falta sigue siendo la cita por campaña: la mayoría de las ventas de Google no trae etiqueta de campaña.
+- **Pauta:** dos campañas de Google Search activas, Urgencias (en aprendizaje, no se toca hasta el 4/1/2027) y Viajes con mascotas (21/12 al 20/1). Meta sin campañas entregando.
+- **IA:** el agente de Kommo responde los mensajes privados de Instagram y Facebook desde el 21/12, con un bot de respaldo para urgencias; WhatsApp es el siguiente paso. El agente de la Tienda de Mascotas volvió a recibir mensajes el 21/12, después de 25 días sin sincronizar.
+- **Reputación:** se dejó la herramienta externa el 18/12; las reseñas se gestionan directo en Google.
 
 ## Cómo se mantiene
 

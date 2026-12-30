@@ -1,6 +1,6 @@
 # 06 · Contenido, redes y reputación
 
-*Corte: 23 de diciembre de 2026.*
+*Corte: 30 de diciembre de 2026.*
 
 ## 1. Contenido y redes
 
@@ -10,6 +10,8 @@
 - **Sello de trayectoria: 71 años.** Un video de marca decía "70 años" y recibió casi todas las impresiones de una campaña; reexportar antes de reutilizarlo.
 - **Propuesta en ideación (23/11):** publicación estilo revista "Casa Segura" sobre cinco peligros de intoxicación en casa, con referencia de estilo de un catálogo editorial. Piezas públicas de urgencias publican ambos canales de atención (ver `01`).
 - **Gestión del 18/12:** nueve respuestas publicadas entre Instagram, Facebook, TikTok y LinkedIn; sin pendientes recientes, salvo los casos en revisión. *Lección:* TikTok tarda en mostrar la respuesta; esperar y recargar dos veces antes de reintentar, para no duplicar.
+- **Gestión del 29/12:** sin comentarios recientes pendientes en las cuatro redes.
+- **Linktree:** 10 botones públicos, uno por necesidad. Desde el 29/12 un programa abre los enlaces cada mañana. Pendiente: la foto de perfil todavía dice "70 años".
 - Diciembre: contenido de ubicación de la sede de Santa Bárbara (video con copys para Instagram, TikTok y LinkedIn) y cortinilla navideña.
 
 ## 2. Reputación de reseñas de Google
@@ -20,10 +22,10 @@
 
 **Regla innegociable:** **prohibido filtrar o enrutar por calificación** (*review gating*; Google lo prohíbe). No se replican el formulario "detener comentario negativo" ni el enrutamiento por estrellas; revisar con jurídico.
 
-**Cómo se trabaja ahora:** revisión semanal fija (lunes) · 4 y 5 estrellas se responden con el estilo aprobado · 1 a 3 estrellas y casos delicados llevan borrador y aprobación previa · solo reseñas de menos de un mes; las negativas antiguas **no se reviven**.
+**Cómo se trabaja ahora (29/12):** Google aprobó el acceso por API y un programa propio lee las tres fichas. La ronda diaria trae cada reseña nueva con su borrador y **solo se publica lo que aprueba una persona**. Las positivas antiguas se responden por tandas (24 al 30/12); las negativas antiguas **no se reviven**. Los lunes se revisan los cambios que Google propone en las fichas.
 
 **Estado (auditoría 21/12):** calificación 4,3 (Santa Bárbara), 4,2 (Tienda de Mascotas Santa Bárbara) y 4,5 (Chicó). En las 50 reseñas más recientes, 82 % tiene respuesta (meta 90 %); todas las de 4 y 5 estrellas recientes están respondidas. Chicó recibe cerca de una reseña al mes (meta: 4).
 
 **Fichas de Google (21/12):** horario real de la Tienda de Mascotas (figuraba 24 horas), Chicó sin la categoría de urgencias, Santa Bárbara sin "se necesita cita" y chat de WhatsApp en las tres. Algunos cambios quedaron en revisión de Google: confirmar que se publicaron.
 
-**Pendiente:** solicitud de reseñas por QR o WhatsApp tras la cita, **sin filtrar por calificación y con consentimiento** · reactivar las publicaciones de Google (la última es del 29/10) · horario especial de fin de año.
+**Pendiente:** solicitud de reseñas por QR o WhatsApp tras la cita, **sin filtrar por calificación y con consentimiento** · reactivar las publicaciones de Google (la última es del 29/10) · cargar los festivos de 2027 en las fichas.

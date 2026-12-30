@@ -14,6 +14,9 @@
 - **CRM:** Kommo reactivado como sistema de medición; embudo único; **cruce nocturno con el call center** (Apps Script y Python, en `scripts/`) que mueve etapas y carga ventas para calcular costo por paciente.
 - **Pauta con reglas de corte** declaradas de antemano, y diagnóstico de que las "conversiones" de plataforma no eran pacientes.
 - **Agentes de IA:** agente de atención en producción para la Tienda de Mascotas (desde el 5/11), agente de IA en redes con bot de respaldo para urgencias (piloto desde el 21/12), evaluación de un asistente con la API de Claude, batería de pruebas.
+- **Sistema autónomo (fase 1, 28/12):** vigilantes del sitio y de los mensajes, revisión de enlaces, lectura diaria de SEO y ronda diaria con propuestas; ninguna acción sin aprobación.
+- **Reputación:** programa propio conectado a la API de Google, con aprobación humana en cada respuesta.
+- **Documentación:** siete manuales de procedimiento, con pantallazos, para que otra persona pueda operar cada frente.
 - **Web y SEO:** datos reales de GA4 y Search Console, rediseño de tres sedes, plan de velocidad.
 
 ## Caso: un agente de IA de atención por WhatsApp, de los datos a producción

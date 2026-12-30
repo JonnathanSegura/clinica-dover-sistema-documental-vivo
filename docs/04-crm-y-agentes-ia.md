@@ -1,6 +1,6 @@
 # 04 · CRM (Kommo), bot, agentes de IA y QVET
 
-*Corte: 23 de diciembre de 2026.*
+*Corte: 30 de diciembre de 2026.*
 
 ## 1. Kommo: de CRM pausado a sistema de medición
 
@@ -20,16 +20,19 @@ El call center registra resultados en una hoja; Kommo no los veía. El script cr
 - **24/11:** la hoja leía la pestaña de octubre; ahora elige sola la del mes (requisito: pestañas con formato "MES AÑO"). Aplicó cambios de noviembre y una muestra de 11 leads coincidió con la hoja.
 - **2/12:** corregida la falla conocida: ahora valida el canal de la fila antes de cargar una venta a un lead con origen Google.
 - **21/12:** la auditoría encontró el cruce en "sin cambios" desde el 1/12. Causas: la hoja entregaba las fechas como número de serie y la regla de canal del 2/12 bloqueaba las filas de WhatsApp, que son casi todas. Se corrigieron ambas, se simuló primero y esa noche aplicó 266 cambios; el 22/12 aplicó 15 más, sin errores. *Lección: un proceso automático que no reporta cambios durante días es una alerta, no una buena noticia.*
+- **29/12:** sigue aplicando (39 cambios esa noche).
 - *Riesgos:* teléfonos mal digitados o no visibles (hay clientes de WhatsApp con nombre de usuario, que llegan sin número); la carga grande de ganados altera la medición por origen de noviembre; ≈ 130 ventas de la hoja sin lead en Kommo (no atribuibles a marketing).
 
 ## 3. Atención por Instagram y Facebook: agente de IA
 
-**Cronología:** 13/11 piloto de bot y agente → 20/11 solo el agente → 25/11 agente apagado por créditos y bot v3 en su lugar → **21/12 el agente vuelve como piloto** en los mensajes privados de Instagram y Facebook, con autorización de gerencia. El bot v3 queda sin disparador, como reversa. Los comentarios se siguen atendiendo a mano. El paso siguiente es el WhatsApp del call center, donde está casi todo el volumen.
+**Cronología:** 13/11 piloto de bot y agente → 20/11 solo el agente → 25/11 agente apagado por créditos y bot v3 en su lugar → **21/12 el agente vuelve como piloto** en los mensajes privados de Instagram y Facebook, con autorización de gerencia. El bot v3 queda sin disparador, como reversa. Los comentarios se siguen atendiendo a mano. El paso siguiente es el WhatsApp del call center, donde está casi todo el volumen (2.632 mensajes entre el 21 y el 27/12; 382 fuera de horario).
+
+**Dos agentes, un solo conocimiento (29/12):** el de redes está encendido. El del WhatsApp del call center está **preparado y apagado**; su salida está prevista para el 4/1, con autorización ese día y solo fuera del turno de la asesora. Toda corrección se aplica y se prueba en los dos.
 
 **Cómo trabaja hoy:**
 - **Primer mensaje:** responde la pregunta y al final agrega el aviso corto de tratamiento de datos. En el segundo pide nombre, mascota y celular. Tutea, con tono cercano y sin adular.
 - **Precios:** los mismos que da la asesora. Agendar y todo lo que requiera una persona se remite al WhatsApp del call center.
-- **Urgencias:** da siempre la dirección de Santa Bárbara y el contacto de recepción. Un **bot de respaldo** detecta palabras clave (golpe, herida, veneno, convulsión…), espera 45 segundos y solo responde si el agente no lo hizo.
+- **Urgencias:** pide ir de inmediato a Santa Bárbara, con la dirección, y agrega el WhatsApp de la asesora. Recepción solo si no le responden. Un **bot de respaldo** detecta palabras clave (golpe, herida, veneno, convulsión…), espera 45 segundos y solo responde si el agente no lo hizo. Desde el 28/12, un aviso interviene si a los 3 minutos nadie contestó.
 - **Conocimiento (22/12):** base única de diez fuentes por tema, armada con respuestas reales del call center, más perfiles de laboratorio y calendario de festivos. Las fuentes anteriores quedan apagadas, no borradas.
 
 **Lecciones de configuración en Kommo:**
@@ -38,6 +41,8 @@ El call center registra resultados en una hoja; Kommo no los veía. El script cr
 - En chats de prueba muy largos llegó a inventar teléfonos: los números exactos van escritos en el rol.
 - Un disparador de cierre automático pensado para redes cerró 12 conversaciones de WhatsApp al guardarlo. Se retiró en un minuto: probar todo disparador sobre un lead de prueba.
 - Al editar etiquetas por API, agregar o quitar de a una; reemplazar la lista borra las demás.
+
+**Vigilancia (28/12):** un programa revisa cada 15 minutos los mensajes sin responder y avisa por correo; las menciones y los videos compartidos solo se anotan.
 
 **Riesgos abiertos:** el filtro de contenido de Kommo bloquea algunos mensajes de urgencia ("atropellado", "se fracturó") y el agente no los contesta; el bot debería cubrirlos (falta probar ese caso) y tiene una pausa mínima de 5 minutos entre disparos. Falta validar varios casos con mensajes reales antes de pasar a WhatsApp.
 

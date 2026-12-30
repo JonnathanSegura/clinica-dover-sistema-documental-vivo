@@ -52,9 +52,19 @@
 | 48 | Ninguna respuesta a una reseña negativa se publica sin aprobación del responsable | Los casos delicados necesitan criterio humano | Las de 4 y 5 estrellas se siguen respondiendo | Vigente desde 21/12/2026 |
 | 49 | Una sola base de conocimiento para el agente de Kommo, por temas; las fuentes viejas se apagan sin borrarse | Había respuestas repetidas y contradictorias entre fuentes | Diez fuentes temáticas, más perfiles de laboratorio y festivos | Aplicada 22/12/2026 |
 | 50 | El agente puede dar los mismos precios que da la asesora | Con solo tres precios remitía casi todo a una persona | Reemplaza la regla del 21/12; siempre con la valoración primero cuando aplica | Vigente desde 22/12/2026 |
-| 51 | Santa Bárbara y Chicó se ofrecen primero; la sede de la alianza, solo en los casos definidos | Orden claro para agente, bot y asesora | Precisa la decisión #14 (ver `01-contexto-y-reglas.md`) | Vigente desde 22/12/2026 |
+| 51 | Santa Bárbara y Chicó se ofrecen primero; la sede de la alianza, solo en los casos definidos | Orden claro para agente, bot y asesora | Precisa la decisión #14 (ver `01-contexto-y-reglas.md`) | Reemplazada en parte el 29/12/2026 (#58) |
 | 52 | Una urgencia recibe una sola respuesta: contesta el agente y el bot solo entra si el agente no lo hizo | El cliente recibía dos mensajes | Coordinación por etiqueta con espera de 45 s | Aplicada 22/12/2026 |
-| 53 | Pausar los anuncios de DiDi al terminar la prueba gratuita | Después de la prueba el costo se descuenta de las ventas y no hay presupuesto autorizado | Se retoman si gerencia lo autoriza | Decidida 23/12/2026 |
+| 53 | Pausar los anuncios de DiDi hasta que gerencia autorice presupuesto | El costo se descuenta de las ventas y no hay presupuesto autorizado | Se retoman si gerencia lo autoriza | Aplicada 23/12/2026 |
+| 54 | Recrear en Google la mejor campaña anterior a mayo, «Clínica Veterinaria», y descartar la campaña navideña de Meta | Google sí trae contactos medibles; el dinero rinde más ahí | Tercera campaña de búsqueda, con página y etiqueta `G-CONSULTAS` | Aplicada 23/12/2026 |
+| 55 | En una urgencia por redes, primero se indica ir a Santa Bárbara; después, el WhatsApp de la asesora. Recepción, solo si no le responden | La persona no debe esperar una respuesta para salir | Aplicada en agente, bot de respaldo y aviso | Vigente desde 28/12/2026 |
+| 56 | Iniciar la fase 1 del sistema autónomo: vigilantes, Tablero Dover y ronda diaria | Enterarse de una falla sin depender de que alguien la note | Avisos por correo y una ronda diaria de lectura | Aplicada 28/12/2026; prueba del 4 al 17-ene |
+| 57 | Toda corrección se aplica y se prueba en los dos agentes de Kommo | Que redes y WhatsApp digan lo mismo | Mismas fuentes y mismas pruebas | Vigente desde 29/12/2026 |
+| 58 | Dover \| Bivett de la 116 solo se ofrece para neurología, oncología, resonancia y sus médicos. Toda urgencia va a Santa Bárbara | Una regla simple evita remisiones equivocadas | Reemplaza en parte la #51 | Vigente desde 29/12/2026 |
+| 59 | Medicina preventiva y consulta general en Santa Bárbara o Chicó, a elección del cliente. Lo de mayor complejidad, solo en Santa Bárbara | Aprovechar las dos sedes | Regla única para agentes y asesora | Vigente desde 29/12/2026 |
+| 60 | Las reseñas se responden con un programa propio, conectado a Google; cada respuesta necesita aprobación | Rapidez sin perder el criterio de una persona | Tres fichas conectadas; precisa la #48 | Aplicada 29/12/2026 |
+| 61 | Cada cambio se documenta el mismo día | Que nadie repita ni deshaga lo hecho ayer | Registro por tema | Vigente desde 29/12/2026 |
+| 62 | Google Ads se revisa solo a pedido; nada programado, ni lectura | Control directo sobre la cuenta que gasta dinero | Los demás frentes sí pueden leerse solos | Ratificada 30/12/2026 |
+| 63 | SEO con lectura diaria automática. Meta por programa queda en pausa y TikTok se cancela | Se automatiza lo que da resultado sin trámites largos | Queda un frente menos en manual | Decidida 30/12/2026 |
 
 ## Nota sobre nombres
 
@@ -62,4 +72,4 @@ Los nombres del equipo comercial se anonimizan en este repositorio público (ver
 
 ## Fuente
 
-Histórico maestro (`../archivo/historico-maestro-2026.md`, sección 27 para las decisiones 1–8) y registros de ejecución de octubre–diciembre de 2026 (decisiones 9–53).
+Memoria del proyecto de mayo a agosto (decisiones 1–8; disponible en el historial de Git) y registros de ejecución de octubre–diciembre de 2026 (decisiones 9–63).

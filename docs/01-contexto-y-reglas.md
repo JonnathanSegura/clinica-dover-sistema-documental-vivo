@@ -1,6 +1,6 @@
 # 01 · Contexto vigente y reglas de trabajo
 
-*Corte: 23 de diciembre de 2026. Este es el documento de partida: qué es Dover hoy y qué reglas aplican a todo lo demás.*
+*Corte: 30 de diciembre de 2026. Este es el documento de partida: qué es Dover hoy y qué reglas aplican a todo lo demás.*
 
 ## 1. La organización
 
@@ -9,14 +9,16 @@ Clínica Dover es una clínica veterinaria premium de Bogotá con tres sedes y d
 | Sede | Enfoque | Notas clave |
 |---|---|---|
 | **Santa Bárbara** (Calle 126A # 7-98) | Urgencias 24/7 sin cita (también de ojos), medicina general e interna, dermatología, cardiología, hospitalización, cirugía, diagnóstico, laboratorio, Tienda de Mascotas | Única sede con urgencias. Escribir siempre "Santa Bárbara" con tilde |
-| **Chicó** (Cl. 97A # 9-82) | Medicina preventiva, nutrición, ortopedia y odontología; Tienda de Mascotas. Lunes a sábado, 7 a. m.–7 p. m. | Sin urgencias, laboratorio, imágenes, cirugía ni esterilización: esos servicios van a Santa Bárbara |
+| **Chicó** (Cl. 97A # 9-82) | Medicina preventiva, consulta general y valoración odontológica; Tienda de Mascotas. Lunes a sábado, 7 a. m.–7 p. m. | Sin urgencias, laboratorio, imágenes, cirugía ni esterilización: esos servicios van a Santa Bárbara |
 | **Dover \| Bivett de la 116** (Calle 116 # 16-8) | Neurología, oncología y resonancia (alianza) | Abrió el 26/10/2026. Marca y pauta las lleva Bivett; Dover solo la nombra en lo propio de la alianza |
 
 **Reglas de servicios (valen para cualquier canal público):**
 - Urgencias = solo Santa Bárbara. Neurología, oncología y resonancia = solo en relación con la sede de la alianza.
-- **Orden de las sedes (22/12):** Santa Bárbara y Chicó son siempre la primera opción. La sede de la alianza se ofrece directamente solo para neurología, oncología, resonancia y sus médicos; para un servicio general, solo si el cliente la nombra. Se escribe siempre "Dover | Bivett de la 116", completo.
+- **Sede según el servicio (29/12):** preventiva y baja complejidad, en Santa Bárbara o Chicó, a elección del cliente; mayor complejidad, solo en Santa Bárbara. La limpieza dental y lo que lleva anestesia también van a Santa Bárbara.
+- **Sede de la alianza (29/12):** solo para neurología, oncología, resonancia y sus médicos, que manejan su propia agenda. Toda urgencia va a Santa Bárbara. Se escribe siempre "Dover | Bivett de la 116", completo.
+- **Laboratorio:** Santa Bárbara, lunes a sábado, 7 a. m.–7 p. m., por orden de llegada.
 - Las citas de oftalmología, ortopedia y nutrición especializada, y las solicitudes de historia clínica, facturas y fórmulas, las recibe el coordinador administrativo.
-- No existen peluquería, baño, spa ni médico a domicilio. El domicilio es solo de productos de las Tiendas de Mascotas.
+- No existen peluquería, baño, spa, hotel, guardería ni médico a domicilio. El domicilio es solo de productos de las Tiendas de Mascotas.
 - Se dice "Tienda de Mascotas", nunca "Pet Center" ni "farmacia".
 - Plan Dover fuera de pauta; Plan Preventivo aplica en Santa Bárbara y Chicó.
 - Visitas a hospitalizados (Santa Bárbara, desde el tríptico "Guía para Tutores", 25/11): 15 minutos, un tutor por franja con turno asignado; franjas distintas para caninos, felinos y UCI, y horario especial en domingos y festivos.
@@ -24,7 +26,7 @@ Clínica Dover es una clínica veterinaria premium de Bogotá con tres sedes y d
 **Canales de atención (los números viven en los canales oficiales de la clínica, no en este repo):**
 - *Call center:* una sola asesora, lunes a viernes 8:00–4:30 p. m. y sábados 8:00–2:30 p. m., sin domingos ni festivos; atiende por WhatsApp (conectado a Kommo en modo coexistencia).
 - *Recepción de Santa Bárbara:* WhatsApp con atención todo el día.
-- *Regla de urgencias (25/11, solo urgencias):* en el turno de la asesora se dirige a su línea; fuera de su turno, a la recepción de Santa Bárbara. Los demás temas fuera de turno no se remiten a recepción. Las piezas públicas de urgencias publican ambos canales.
+- *Regla de urgencias:* primero, ir a Santa Bárbara sin esperar respuesta. En redes se agrega el WhatsApp de la asesora, y recepción solo si no le responden (28/12). En piezas y atención general, en el turno de la asesora se da su línea y fuera de él, recepción (25/11). Los demás temas fuera de turno no se remiten a recepción. Las piezas públicas de urgencias publican ambos canales.
 - *Tiendas de Mascotas:* una línea de WhatsApp por tienda (app suelta, fuera de Kommo); asesoras de lunes a sábado en el horario de cada tienda.
 - *QVET:* línea de recordatorios y campañas por API; **nunca** se conecta a Kommo ni se usa en anuncios.
 
@@ -40,10 +42,10 @@ Clínica Dover es una clínica veterinaria premium de Bogotá con tres sedes y d
 
 | Quién decide | Qué |
 |---|---|
-| Se ejecuta sin preguntar | Reseñas de 4–5★ con estilo aprobado, comentarios amables, informes de solo lectura, documentación |
-| Borrador y OK del responsable | Reseñas de 1–3★, quejas, casos legales o de gerencia, textos nuevos para bot o agente, cambios de reglas |
+| Se ejecuta sin preguntar | Comentarios amables con estilo aprobado, informes de solo lectura, documentación |
+| Borrador y OK del responsable | Toda respuesta a reseñas por el programa propio (29/12), quejas, casos legales o de gerencia, textos nuevos para bot o agente, cambios de reglas |
 | Solo gerencia | Subir presupuesto, pagos, borrados permanentes, uso de datos de pacientes, decisiones legales |
-| Nunca sin orden expresa | Encender el agente HUBU en la tienda; mezclar el WhatsApp de QVET con Kommo |
+| Nunca sin orden expresa | Encender el agente HUBU en la tienda; mezclar el WhatsApp de QVET con Kommo; programar algo en Google Ads |
 
 ## 3. Reglas de marca y de textos al cliente
 

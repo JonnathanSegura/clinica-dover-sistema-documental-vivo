@@ -1,14 +1,14 @@
 # 03 · Pauta (Google Ads y Meta), canal DiDi y medición
 
-*Corte: 23 de diciembre de 2026. Las cifras de gasto por campaña viven en los informes internos del proyecto; aquí quedan decisiones, aprendizajes y estado.*
+*Corte: 30 de diciembre de 2026. Las cifras de gasto por campaña viven en los informes internos del proyecto; aquí quedan decisiones, aprendizajes y estado.*
 
 ## 1. Reglas de la pauta
 
 - **Tope mensual** de gerencia para Google + Meta (el crédito promocional de Google no cuenta como gasto propio). Subir presupuesto exige autorización de gerencia.
-- **Google Ads:** nada automático ni programado sin autorización; los cambios se hacen uno a uno, con autorización previa, y se documentan el mismo día. Antes de proponer un cambio se revisa qué se hizo y qué se revirtió.
+- **Google Ads:** nada automático ni programado, ni siquiera lectura (ratificado el 30/12); se revisa a pedido; los cambios se hacen uno a uno, con autorización previa, y se documentan el mismo día. Antes de proponer un cambio se revisa qué se hizo y qué se revirtió.
 - **Un solo KPI de negocio:** consultas y citas atribuibles frente al costo (cruzando con Kommo y la factura). Las "conversiones" de plataforma no son pacientes.
 - **Declarar antes de gastar** qué resultado justifica seguir y cuándo se detiene (regla de corte). Verificar tras publicar que Meta no haya cambiado presupuestos por su cuenta.
-- Etiquetas de origen uniformes entre canales y Kommo (`G-URGENCIAS`, `G-VIAJES`, `G-SITIO`, `META-…`). Nunca usar la línea de QVET en anuncios.
+- Etiquetas de origen uniformes entre canales y Kommo (`G-URGENCIAS`, `G-VIAJES`, `G-CONSULTAS`, `G-SITIO`, `META-…`). Nunca usar la línea de QVET en anuncios.
 
 ## 2. Google Ads
 
@@ -24,7 +24,9 @@
 | 1/12 | Search Urgencias sigue encendida en diciembre con su presupuesto base; revisión prevista para el 15/12 | La revisión no se hizo ese día; la reemplazó la auditoría del 21/12 |
 | 21/12 | **Auditoría y ajuste de Urgencias:** puja a Maximizar conversiones sin CPA objetivo, llamadas de 60 s o más como conversión, 32 negativas nuevas, anuncios completados, enlaces automáticos de Google apagados y ubicación solo de Santa Bárbara | Google contaba cerca del doble de contactos que Kommo; la campaña mostraba también las fichas de Chicó y de la Tienda. No se toca hasta el **4/1/2027** |
 | 21/12 | Se publica **Search "Viajes con mascotas"** (certificado, vacunas y revisión; ambas sedes; hasta el 20/1) | Página propia, texto de WhatsApp propio y etiqueta `G-VIAJES`, probada de punta a punta el mismo día |
+| 23/12 | Se publica **Search "Clínica Veterinaria"** (consulta, ecografía y profilaxis dental; hasta el 31/1) | Recrea la mejor campaña anterior a mayo, corregida; 9 contactos en Kommo en sus primeros 5 días |
 
+**Lectura del 28/12:** tres campañas de búsqueda encendidas. Del 21 al 27/12 entraron 39 contactos con etiqueta de Google y ninguno tiene cita marcada.
 **Resultado de diciembre (lectura 22/12):** 31 leads `G-URGENCIAS` en Kommo y ninguna cita ni venta de esos leads. La cifra no prueba que no haya pacientes: las urgencias entran por recepción, que no registra el origen. Viajes todavía no tiene datos suficientes para juzgarla.
 **Calidad del tráfico:** cerca de la mitad del gasto va a búsquedas que Google no muestra; entre las visibles había competidores, barrios lejanos y "gratuito", ya excluidos. No aplicar las recomendaciones automáticas (Máximo rendimiento, IA Max, concordancia amplia, CPA objetivo).
 **Cobertura humana:** más de 4 de cada 5 leads de Urgencias llegan fuera del horario de la asesora (26 de 31 en diciembre); por eso la respuesta automática y la regla de dos números (ver `04`) son parte de la pauta.
@@ -34,14 +36,15 @@
 - **Jun–jul (Tienda de Mascotas, Rappi, Semana del Perro):** solo ≈ 27 % de las conversaciones llegaban a registrarse como lead. *El cuello de botella era la fuga entre conversación y seguimiento, no la demanda.*
 - **Reconocimiento (28/10):** alcance muy superior al planeado, pero >90 % del gasto fue a Facebook (la red más pequeña) y casi no movió seguidores. Se corrigió con ubicaciones manuales y fecha de fin. *Declarar el éxito de antemano.*
 - **Noviembre:** "Valoración" (leads, 17–20/11) → 37 clics, 2 conversaciones, 0 citas → pausada. "Seguidores" (desde 20/11) → pausada el 26/11 para liberar presupuesto. **"Gabrica 15 %"** (Tiendas de Mascotas, 27–28/11, dos conjuntos con destino al WhatsApp de cada tienda y texto precargado por tienda): 3 conversaciones, sin ventas confirmadas.
-- **Estado 22/12:** ninguna campaña entrega y las antiguas figuran como completadas, así que ya no se ve riesgo de que se reactiven solas. El estado de pagos de la cuenta está sin verificar. Hay una campaña navideña en preparación, sin aprobar.
+- **Estado 22/12:** ninguna campaña entrega y las antiguas figuran como completadas, así que ya no se ve riesgo de que se reactiven solas. El estado de pagos de la cuenta está sin verificar. La campaña navideña se descartó el 23/12.
 - **Lecciones:** una conversación en WhatsApp no es una cita; la página puente de la tienda ya se probó y no funcionó; al conectar un número, Meta puede reasignar el conjunto y reiniciar fechas: revisar todo.
 
 ## 4. Canal DiDi (comercio electrónico de terceros)
 
 Vía manual (se descartó la API el 4/11), con las Tiendas de Mascotas de Santa Bárbara y Chicó y el mismo catálogo (≈ 772 artículos cargados). Horario igual al de las asesoras de cada tienda.
 
-**Auditoría del 18/12:** 77 visitas, 7 carritos y 3 pedidos pagados en 30 días. *El problema es la exposición, no la conversión.* Se activó la prueba gratuita de anuncios, que vence hacia el 25/12. **Decisión del 23/12:** pausar los anuncios hasta que gerencia autorice presupuesto. **Pendientes:** programa de impulso (lo debe activar DiDi), festivos, contrato y datos de pago (Dirección Administrativa) y stock real.
+**Auditoría del 18/12:** 77 visitas, 7 carritos y 3 pedidos pagados en 30 días. *El problema es la exposición, no la conversión.* Los anuncios quedaron en pausa el 23/12, hasta que gerencia autorice presupuesto.
+**Ajustes del 23 y 28/12:** catálogo de 2 a 9 categorías, productos económicos y disponibles de primeros, y festivos cargados hasta el 11/1. Primera semana después (21–27/12): las visitas pasaron de 22 a 31 y los carritos, de 0 a 4. Hay una reunión acordada con DiDi. **Pendientes:** programa de impulso (lo debe activar DiDi), contrato y datos de pago (Dirección Administrativa) y stock real.
 
 ## 5. Medición
 
